@@ -1,0 +1,51 @@
+---
+title: "Proyecto Final - Análisis de Ventas"
+author: "Introduccion a la programacion en R"
+---
+
+# Consigna del Proyecto Final
+
+## Nombre del Proyecto:
+**Análisis Exploratorio de Datos de Ventas de un Negocio Local**
+
+## Objetivo General
+Aplicar todos los conocimientos adquiridos durante el curso para desarrollar un análisis exploratorio de datos (EDA) de ventas de un negocio local. El objetivo es identificar patrones de comportamiento, resumir la información clave mediante estadísticas y gráficos, y obtener recomendaciones prácticas para la toma de decisiones.
+
+## Dataset
+Utilizar el archivo `ventas_negocio.csv`, que contiene los registros de ventas durante el año 2023. Las columnas del archivo son:
+
+- `fecha`: Fecha de la transacción.
+- `producto`: Producto vendido.
+- `categoria`: Categoría del producto.
+- `precio_unitario`: Precio por unidad.
+- `cantidad`: Cantidad de unidades vendidas.
+- `region`: Región de venta.
+
+## Pasos del Proyecto
+
+### 1. Carga y exploración inicial
+- Leer el archivo CSV.
+- Visualizar los primeros registros y estructura del dataset.
+- Identificar tipos de datos y posibles valores faltantes.
+
+### 2. Transformación de datos
+- Convertir `fecha` al tipo `Date`.
+- Crear una nueva columna `ingreso_total` como `precio_unitario * cantidad`.
+- Convertir `producto` y `categoria` en factores.
+
+### 3. Análisis descriptivo
+- Calcular el ingreso total por mes.
+- Identificar los productos y categorías más vendidos.
+- Calcular estadísticas descriptivas (media, mediana, desviación estándar de ingresos).
+
+### 4. Visualización de datos
+- Crear un gráfico de líneas de ingresos por mes.
+- Gráfico de barras de los productos más vendidos.
+- Gráfico de cajas para analizar los ingresos por categoría.
+
+### 5. Modelo predictivo simple
+- Aplicar una regresión lineal para predecir `ingreso_total` usando `cantidad` y `precio_unitario`.
+
+### 6. Conclusiones
+- Identificar al menos 3 insights del análisis.
+- Redactar recomendaciones en base a los resultados obtenidos.

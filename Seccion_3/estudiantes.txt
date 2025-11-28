@@ -1,0 +1,4 @@
+id	nombre	edad	carrera
+1	Ana	23	Medicina
+2	Juan	24	Economía
+3	Luisa	22	Literatura
